@@ -38,6 +38,6 @@ El segundo es capaz de realizar y atender ciertas tareas o peticiones en nombre 
 	Servidor de imagen: permite  alojar  grandes cantidades  de imagenes  sin consumir  recursos de nuestro servidor web  en el almacenamiento o para almacenar  fotografias personales o profecionales 
 
 # MAPA CONCEPTUAL
-
+![MAPA CONCEPTUAL ](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/IMG-20170821-WA0006.jpg)
 
 
