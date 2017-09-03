@@ -3,8 +3,9 @@
 ### Windows Server es una marca que abarca una línea de productos servidor de Microsoft Corporation, consiste en un sistema operativo diseñado para servidores de Microsoft y una gama de productos dirigidos al mercado más amplio de negocios. Windows Server ofrece más control sobre la infraestructura de servidores y red, mejor hosting, protección del sistema operativo y el entorno de red, herramientas administrativas intuitivas, facilidad de consolidación, virtualización de servidores y aplicaciones.
 # PASOS PARA INSTALAR WINDOWS SERVER
 ## PRIMER PASO: 
-### Lo primero que vamos hacer 
+### Paso 1.-Lo primero que vamos hacer es tener una partición en nuestra computadora y una memoria con el sistema operativo como se muestra en la imagen:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21363479_922806837876463_1925387693_o.jpg)
+### Paso 2.-posicionamos nuestro cursor en donde se encuentra la memoria damos clic derecho: 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329691_922806681209812_623948807_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329637_922806564543157_1288077507_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21363474_922806351209845_579949450_o.jpg)
