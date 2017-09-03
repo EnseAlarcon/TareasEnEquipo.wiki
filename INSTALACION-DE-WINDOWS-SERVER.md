@@ -7,6 +7,7 @@
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21363479_922806837876463_1925387693_o.jpg)
 ### Paso 2.-posicionamos nuestro cursor en donde se encuentra la memoria damos clic derecho: 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329691_922806681209812_623948807_o.jpg)
+### Paso 3.- después de haber dado clic en montar nos desplegara la siguiente lista de archivos en el cual vamos dar clic en Setup:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329637_922806564543157_1288077507_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21363474_922806351209845_579949450_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329409_922806357876511_1115992828_o.jpg)
