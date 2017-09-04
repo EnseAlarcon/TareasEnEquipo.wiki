@@ -15,6 +15,7 @@
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329409_922806357876511_1115992828_o.jpg)
 ### Paso 6.- nos aparecerá la siguiente imagen la cual tenemos cuatro opciones en las que debemos fijarnos bien ya que si instalamos la incorrecta la forma de seguir instalando sera por medio de comandos: 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329554_922805927876554_508135134_o.jpg)
+### Paso 7.- Después de dar clic en siguiente nos aparece la siguiente imagen en la cual vamos a escoger en que disco vamos a instalar y posteriormente damos clic en siguiente:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330551_922805951209885_1499674006_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330894_922805954543218_1234813148_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329648_922805984543215_1425907341_o.jpg)
