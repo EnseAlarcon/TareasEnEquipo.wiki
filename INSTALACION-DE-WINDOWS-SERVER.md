@@ -19,9 +19,11 @@
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330551_922805951209885_1499674006_o.jpg)
 ### Paso 8.- En este paso tenemos que aceptar los términos y licencia y damos clic en siguiente:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330894_922805954543218_1234813148_o.jpg)
-### Paso 9.- 
+### Paso 9.- La siguiente pantalla muestra los pasos que se irán cargando empezando por Copiar archivos de Windows:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329648_922805984543215_1425907341_o.jpg)
+### Paso 10.- Lo único que tenemos que hacer es esperar y nos damos cuenta que se pone una palomita en color verde y se empezara a cargar el siguiente:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329476_922805907876556_1765640116_o.jpg)
+### Paso 11.- 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21389193_922804737876673_1998124664_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329432_922805291209951_816767902_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330875_922804911209989_182936688_o.jpg)
