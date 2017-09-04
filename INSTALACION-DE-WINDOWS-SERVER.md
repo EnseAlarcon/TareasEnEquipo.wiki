@@ -5,10 +5,11 @@
 ## PRIMER PASO: 
 ### Paso 1.-Lo primero que vamos hacer es tener una partición en nuestra computadora y una memoria con el sistema operativo como se muestra en la imagen:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21363479_922806837876463_1925387693_o.jpg)
-### Paso 2.-posicionamos nuestro cursor en donde se encuentra la memoria damos clic derecho: 
+### Paso 2.-Posicionamos nuestro cursor en donde se encuentra la memoria damos clic derecho: 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329691_922806681209812_623948807_o.jpg)
-### Paso 3.- después de haber dado clic en montar nos desplegara la siguiente lista de archivos en el cual vamos dar clic en Setup:
+### Paso 3.- Después de haber dado clic en montar nos desplegara la siguiente lista de archivos en el cual vamos dar clic derecho en Setup:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329637_922806564543157_1288077507_o.jpg)
+### Paso 4.- Una vez que dimos clic derecho desplegara un menu
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21363474_922806351209845_579949450_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329409_922806357876511_1115992828_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329554_922805927876554_508135134_o.jpg)
