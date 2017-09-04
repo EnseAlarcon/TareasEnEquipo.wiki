@@ -33,7 +33,8 @@
 ![](21299006_922804301210050_51225811_o.jpg	)
 ### Paso 14.-
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21362275_922804051210075_378939055_o.jpg)
-
+### Paso 15.- Es así como terminamos nuestra instalación y se muestra en la siguiente imagen que nos pide la contraseña para poder ingresar ya a nuestro sistema Windows Server: 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329752_922803867876760_1102229425_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330547_922591804564633_373993981_o.jpg)
+### SE MUESTRA EL ESCRITORIO DE WINDOWS SERVER:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330933_922591584564655_1479088870_o.jpg)
