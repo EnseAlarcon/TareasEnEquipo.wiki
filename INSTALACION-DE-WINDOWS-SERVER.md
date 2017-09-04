@@ -28,9 +28,10 @@
 ### Paso 12.- En este paso lo que haremos sera esperar a que carge completamente y daremos clic en reiniciar ahora como se muestra en la imagen:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21389193_922804737876673_1998124664_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21390338_922804617876685_399674217_o.jpg)
-### Paso 13.-
+### Paso 13.- Esperamos un  momento y llegaremos a la configuración en al cual llenamos los campos hay que recordar que usuario ponemos y que contraseña: 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21362145_922804414543372_610356343_o.jpg)
 ![](21299006_922804301210050_51225811_o.jpg	)
+### Paso 14.-
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21362275_922804051210075_378939055_o.jpg)
 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329752_922803867876760_1102229425_o.jpg)
