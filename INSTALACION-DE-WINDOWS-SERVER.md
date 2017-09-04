@@ -17,8 +17,9 @@
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329554_922805927876554_508135134_o.jpg)
 ### Paso 7.- Después de dar clic en siguiente nos aparece la siguiente imagen en la cual vamos a escoger en que disco vamos a instalar y posteriormente damos clic en siguiente:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330551_922805951209885_1499674006_o.jpg)
-### Paso 8.- en este paso tenemos que aceptar los terminos y licencia y damos clic en siguiente:
+### Paso 8.- En este paso tenemos que aceptar los términos y licencia y damos clic en siguiente:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330894_922805954543218_1234813148_o.jpg)
+### Paso 9.- 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329648_922805984543215_1425907341_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329476_922805907876556_1765640116_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21389193_922804737876673_1998124664_o.jpg)
