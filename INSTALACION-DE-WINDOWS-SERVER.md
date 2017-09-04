@@ -24,8 +24,6 @@
 ### Paso 10.- Lo único que tenemos que hacer es esperar y nos damos cuenta que se pone una palomita en color verde y se empezara a cargar el siguiente:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329476_922805907876556_1765640116_o.jpg)
 ### Paso 11.- 
-![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21389193_922804737876673_1998124664_o.jpg)
-![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329432_922805291209951_816767902_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330875_922804911209989_182936688_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21389193_922804737876673_1998124664_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21390338_922804617876685_399674217_o.jpg)
