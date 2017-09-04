@@ -25,9 +25,10 @@
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329476_922805907876556_1765640116_o.jpg)
 ### Paso 11.- esperamos a que cargen todos los puntos que tenemos en la lista y a que se pongan las palomitas verdes como se muestra en a imagen:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330875_922804911209989_182936688_o.jpg)
-### Paso 12.- 
+### Paso 12.- En este paso lo que haremos sera esperar a que carge completamente y daremos clic en reiniciar ahora como se muestra en la imagen:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21389193_922804737876673_1998124664_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21390338_922804617876685_399674217_o.jpg)
+### Paso 13.-
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21362145_922804414543372_610356343_o.jpg)
 ![](21299006_922804301210050_51225811_o.jpg	)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21362275_922804051210075_378939055_o.jpg)
