@@ -11,8 +11,9 @@
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329637_922806564543157_1288077507_o.jpg)
 ### Paso 4.- Una vez que dimos clic derecho desplegara un menu en el que damos clic en ejecutar como administrador:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21363474_922806351209845_579949450_o.jpg)
-### Paso 5.- Aparecerá la siguiente imagen y damos clic en ejecutar: 
+### Paso 5.- Aparecerá la siguiente imagen y damos clic en instalar ahora: 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329409_922806357876511_1115992828_o.jpg)
+### Paso 6.- nos aparecerá la siguiente imagen la cual tenemos cuatro opciones en las que debemos fijarnos bien ya que si instalamos la incorrecta la forma de seguir instalando sera por medio de comandos: 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21329554_922805927876554_508135134_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330551_922805951209885_1499674006_o.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330894_922805954543218_1234813148_o.jpg)
