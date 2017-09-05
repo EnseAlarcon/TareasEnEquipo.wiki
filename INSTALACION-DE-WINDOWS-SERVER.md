@@ -40,4 +40,4 @@
 ### SE MUESTRA EL ESCRITORIO DE WINDOWS SERVER:
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21330933_922591584564655_1479088870_o.jpg)
 ## CONCLUSIÓN
-### El resultado  como podemos observar en las imágenes anteriores es favorable ya que logramos particionar e instalar  correctamente windows server.
+### El resultado  como podemos observar en las imágenes anteriores es favorable ya que logramos particionar e instalar  correctamente Windows Server.
