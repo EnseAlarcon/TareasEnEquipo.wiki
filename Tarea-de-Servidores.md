@@ -7,8 +7,9 @@
 ### Hay dos tipos de servidores uno es a nivel maquina y otro a nivel software:
 El primero es un dispositivo que cuenta con microprocesador, memoria RAM, placa del sistema y disco duro con capacidad suficiente para enviar y recibir informacion.
 El segundo es capaz de realizar y atender ciertas tareas o peticiones en nombre de los usuarios y devolverle una respuesta en concordancia.
-## 4.- tipos de servidores:
-	Servidor de Base de Datos(DB):Es aquel que da servicios de almacenamiento y gestión de bases de datos a sus clientes. Una base de datos es un sistema que nos permite almacenar grandes cantidades de información. Por ejemplo, todos los datos de los clientes de un banco y sus movimientos en las cuentas.
+## 4.- Tipos de servidores:
+###Servidor de Base de Datos(DB):
+Es aquel que da servicios de almacenamiento y gestión de bases de datos a sus clientes. Una base de datos es un sistema que nos permite almacenar grandes cantidades de información. Por ejemplo, todos los datos de los clientes de un banco y sus movimientos en las cuentas.
 	
 
 	Servidor Web (Web Server): Sirve como contenido estatico a un  navegador, carga un archivo y lo sirve a traves de la red al navegador  de un usuario.
