@@ -4,7 +4,7 @@
 ##  2.- caracteristicas:
 ### Puede ser centralizado o distribuido: el primero se refiere cuando todos los servicios están en el mismo equipo,el segundo es cuando los servicios están situados en diferentes lugares.
 ##  3.- Clasificacion de servidores:
-### hay dos tipos de servidores uno es a nivel maquina y otro a nivel software:
+### Hay dos tipos de servidores uno es a nivel maquina y otro a nivel software:
 El primero es un dispositivo que cuenta con microprocesador, memoria RAM, placa del sistema y disco duro con capacidad suficiente para enviar y recibir informacion.
 El segundo es capaz de realizar y atender ciertas tareas o peticiones en nombre de los usuarios y devolverle una respuesta en concordancia.
 ## 4.- tipos de servidores:
