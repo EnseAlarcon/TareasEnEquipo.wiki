@@ -3,3 +3,4 @@
 ### lo que vamos hacer sera en la pantalla escogeremos la de agregar roles y características:
 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/1.jpg?raw=true)
+https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/2.jpg
