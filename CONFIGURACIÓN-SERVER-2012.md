@@ -3,7 +3,9 @@
 ### lo que vamos hacer sera en la pantalla escogeremos la de agregar roles y características:
 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/1.jpg?raw=true)
+###Tenemos que  hacegurarnos de que la computadora este conectada directamente al Internet.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/2.jpg)
+### Tenemos que configurar el protocolo de Internet version 4 de acuerdo a lo requerido y damos clic en "Aceptar".
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/4.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/5.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/6.jpg)
