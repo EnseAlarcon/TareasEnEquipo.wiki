@@ -7,17 +7,34 @@
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/2.jpg)
 ### Tenemos que configurar el protocolo de Internet version 4 de acuerdo a lo requerido y damos clic en "Aceptar".
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/4.jpg)
+### Podemos observar las propiedades del sistema,observamos que el nombre de equipo es: WIN-9SLVFN223EP
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/5.jpg)
+### Hacemos los cambios en el dominio o el nombre del equipo, nosotros elegimos dar clic en "Aceptar" sin hacer cambios y continuamos.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/6.jpg)
+###Iniciamos la configuración del servidor  dando doble clic en el paso numero 2 que dice "Agregar roles y características".
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/7.jpg)
+### En la ventana emergente tenemos que verificar la cuenta del administrador, que estén correctas las configuraciones de red y que contemos con las actualizaciones correspondientes, cuando ya verificamos lo anterior damos clic en siguiente.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/8.jpg)
+### Seleccionamos el tipo de instalación nosotros elegimos la opción que dice:"Instalación básica en características o en roles", continuamos
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/9.jpg)
+### S elecionamos el servidor del grupo de servidores en este caso seleccionamos el que se  creo al inicio en propiedades del sistema llamado "DC1".
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/10.jpg)
+### Se selecionan todos los roles del servidor  continuamos.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/11.jpg)
+### En esta ventana el asistente, para agregar  roles y características  nos pide que se instale lo siguiente:
+### 1.-Herramientas de administración remota.
+### 2.-Herramientas de administración de roles.
+### 3.-Herramientas de AD DS y AD LDS.
+### 4.-Herramientas de AD DS.
+### una vez seleccionados podemos continuar.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/12.jpg)
+###En esta ventana de configuracion de AD CS  no cambiamos nada, continuamos dando clic en siguiente.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/13.jpg)
+### En esta ultima ventana de configuración de roles y características esperamos el proceso de la instalación tarda uno minutos.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/14.jpg)
+### Continuamos con la configuración de implementacion, seleccionamos la operación de implementacion: elegimos la primera opcion y el dominio: DC1 que se creo anteriormente y continuamos.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/15.jpg)
+###En esta especificamos las caracteristicas del controlador de dominios cuando se ha especificado, agregamos una contraseña que nos permita la restauracion de servicios de directorios(DSRM) y damos clic en siguiente.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/16.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/17.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/18.jpg)
