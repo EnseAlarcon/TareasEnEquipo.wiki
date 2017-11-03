@@ -16,11 +16,11 @@
 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/5.jpg)
 
-### Hacemos los cambios en el dominio o el nombre del equipo, nosotros elegimos dar clic en "Aceptar" sin hacer cambios y continuamos.
+
 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/6.jpg)
 
-
+### Hacemos los cambios en el dominio o el nombre del equipo, nosotros elegimos dar clic en "Aceptar" sin hacer cambios y continuamos.
 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/7.jpg)
 ### Iniciamos la configuración del servidor  dando doble clic en el paso numero 2 que dice "Agregar roles y características".
