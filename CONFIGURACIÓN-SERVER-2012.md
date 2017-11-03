@@ -66,9 +66,13 @@
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/16.jpg)
 ### En esta especificamos las características del controlador de dominios cuando se ha especificado, agregamos una contraseña que nos permita la restauración de servicios de directorios(DSRM) y damos clic en siguiente.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/17.jpg)
+### No hacemos cambios en esta ventana de lla opciones de DNS damos clic en siguiente.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/18.jpg)
+### En este paso  se especiffica el periodo de validacion que tendra el certificado generado, no hacemos cambios y contunuamos.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/19.jpg)
+### En la comprobación  de requisitos previos nos arroja una alerta que dice que todos los componentes de requisitos previos se realizaron correctamente en caso de lo contrario se tendrá que volver a verificar  cuando ya se  a verificado podemos continuar.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/20.jpg)
+### El  equipo se reiniciara automáticamente, para poder  guardar los cambios  previamente realizados.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/22.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/23.jpg)
