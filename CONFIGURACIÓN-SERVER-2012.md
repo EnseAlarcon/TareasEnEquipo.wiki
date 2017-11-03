@@ -66,7 +66,7 @@
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/16.jpg)
 ### En esta especificamos las características del controlador de dominios cuando se ha especificado, agregamos una contraseña que nos permita la restauración de servicios de directorios(DSRM) y damos clic en siguiente.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/17.jpg)
-### No hacemos cambios en esta ventana de lla opciones de DNS damos clic en siguiente.
+### No hacemos cambios en esta ventana de la opciones de DNS damos clic en siguiente.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/18.jpg)
 ### En este paso  se especiffica el periodo de validacion que tendra el certificado generado, no hacemos cambios y contunuamos.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/19.jpg)
@@ -74,6 +74,7 @@
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/20.jpg)
 ### El  equipo se reiniciara automáticamente, para poder  guardar los cambios  previamente realizados.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21.jpg)
+### Cuando ya reinicio el equipo nos pide que iniciemos secion para ello  debemos agregar la contraseña de administrador.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/22.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/23.jpg)
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/25.jpg)
