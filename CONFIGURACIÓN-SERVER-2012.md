@@ -1,4 +1,15 @@
 ## CONFIGURACIÓN DE ROLES Y CARACTERÍSTICAS
+
+## ¿QUE SON LOS ROLES Y CARACTERÍSTICA?
+
+### Roles
+Un rol de servidor es un conjunto de programas de software que, una vez que se instalan y configuran correctamente, permiten a un equipo realizar una función específica para varios usuarios u otros equipos de una red. En términos generales, los roles comparten las siguientes características.
+
+### Características
+Las características son programas de software que, aunque no forman parte directamente de los roles, pueden complementar o aumentar su funcionalidad, o mejorar la funcionalidad del servidor, independientemente de los roles que estén instalados. Por ejemplo, la característica Clúster de conmutación por error aumenta la funcionalidad de otros roles, como Servicios de archivo y Servidor DHCP, ya que permite a estos roles unirse a clústeres de servidores para obtener una mayor redundancia y rendimiento. Cliente Telnet es otra característica que le permite comunicarse de forma remota con un servidor telnet a través de una conexión red, una funcionalidad que mejora las opciones de comunicación del servidor.
+
+## EMPEZANDO CONFIGURACIÓN 
+
 ### En esta primer configuración lo que vamos hacer es configurar los roles y características para lo cual vamos a seguir los siguientes pasos:
 ### Lo que vamos hacer sera en la pantalla escogeremos la de agregar roles y características:
 
