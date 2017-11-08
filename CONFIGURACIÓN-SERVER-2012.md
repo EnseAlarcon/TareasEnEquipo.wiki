@@ -85,15 +85,30 @@ Las características son programas de software que, aunque no forman parte direc
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/20.jpg)
 ### El  equipo se reiniciara automáticamente, para poder  guardar los cambios  previamente realizados.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/21.jpg)
+
 ### Cuando ya reinicio el equipo nos pide que iniciemos secion para ello  debemos agregar la contraseña de administrador.
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/22.jpg)
+
+### Despues de ingresar las contraseña ya tendremos acceso a los roles y características 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/23.jpg)
+
+###  Posterior mente nos dirigimos al apartado de   IIS servidores  y le damos clic en  en DC1 y nos desplegara un menu  y le daremos clic en  Administradores de internet  information  services IIS
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/25.jpg)
+
+###  Nos aparecerá   la siguiente pantalla y   donde nos preguntara  si deseamos utilizar la plataforma  y le damos en la opción  si  
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/26.jpg)
+
+### Después seleccionamos  la opción de  seleccionar usuarios o grupos   llenamos todos los campos  y creamos el FTP
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/29.jpg)
+
+###   nos aparecerá  la siguiente  imagen la cual   es de los archivos compartidos de FTP y nos dirá que la carpeta esta compartida ya que cambiamos los permisos y le damos en la opción de listo 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/30.jpg)
+
+###  Después nos dirigimos a la carpeta D/FTP y  estando en ella nos encontramos la carpeta prueba 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/32.jpg)
-![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/33.jpg)
+
+###  Estando en la carpeta de prueba  la abrimos y  la vamos a  a compartir  con la otra maquina  y vamos a compartir   el documento que dice  hola y veremos que se compartio a la otra maquina con mucho éxito 
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/34.jpg)
+
 ![](https://github.com/EnseAlarcon/TareasEnEquipo/blob/master/32.jpg)
 
